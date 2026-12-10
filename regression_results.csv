@@ -1,0 +1,4 @@
+Phenomenon,Intercept,Slope,R2,r,p_value,RMSE
+Suppression,1.5333,1.1,0.411,0.6411,0.0,0.511
+Modification,1.0847,1.0096,0.5346,0.7312,0.0,0.4542
+Mechanics/Mechanism,1.2667,0.5133,0.0497,0.223,0.004,0.6491
